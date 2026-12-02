@@ -1,0 +1,22 @@
+\07             \70 ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ» \07
+             \70 º                                                º \07
+             \70 º   \74ERROR: BIOS/LEGACY BOOT OF UEFI-ONLY MEDIA\70   º \07
+             \70 º                                                º \07
+             \70 ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼ \07
+
+             This drive was created by NotRufus [\09https://github.com/dennis-kf0rlx/NotRufus\07].
+
+             It can boot in \04UEFI mode only\07 but you are trying to
+             boot it in BIOS/Legacy mode. THIS WILL NOT WORK!
+
+             To remove this message you need to do \02ONE\07 of the following:
+             o If this computer supports UEFI, go to your UEFI settings
+               and lower or disable the priority of \09CSM/Legacy mode\07.
+             o \02OR\07 Recreate the drive in NotRufus and use:
+               * \09Partition scheme\07 -> \09MBR\07.
+               * \09Target system\07 -> \09BIOS (...)\07
+             o \02OR\07 Erase the whole drive in NotRufus by selecting:
+               * \09Boot Type\07 -> \09Non bootable\07
+
+             Note: You may also see this message if you installed a new
+             OS and your computer is unable to boot that OS in UEFI mode.
